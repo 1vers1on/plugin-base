@@ -1,0 +1,7 @@
+name: SpigotPluginBase
+version: "${version}"
+main: net.ellie.plugin.SpigotPluginBase
+api-version: "1.21"
+description: A base Spigot plugin
+authors:
+  - YourName
